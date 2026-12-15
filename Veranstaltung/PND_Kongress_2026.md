@@ -25,20 +25,6 @@ tags:
   - Neuropsychologie
 ---
 
-## Verknüpfungen
-
-- [[Parkinson Netzwerke Deutschland e.V.]]
-- [[ParkinsonNetz RheinNeckar+]]
-- [[Parkinson-Netzwerkversorgung]]
-- [[Parkinson Nurse]]
-- [[Netzwerk-Akademie]]
-- [[Interprofessionelle Parkinsonversorgung]]
-- [[Patientenschule]]
-- [[Parkinson Guide]]
-- [[Tobias Warnecke]]
-- [[Carsten Eggers]]
-- [[Lars Tönges]]
-
 # Parkinson-Netzwerkkongress 2026
 
 **Dopaministen auf der Langstrecke –
@@ -59,6 +45,8 @@ sowie die Weiterentwicklung regionaler und
 überregionaler Parkinsonnetzwerke.
 
 ## Eigene Mitwirkung
+
+Kongresspräsident
 
 Begrüßung als Sprecher des ParkinsonNetz
 RheinNeckar+.
